@@ -1,0 +1,15 @@
+{
+  "version": "0.1",
+  "location_ids": ["base", "ridge", "lake"],
+  "travel_min": [[0, 10, 12], [20, 0, 13], [8, 14, 0]],
+  "days": [
+    {"id": "fri", "earliest_min": 480, "latest_min": 600, "start": "base", "end": "base"},
+    {"id": "sat", "earliest_min": 540, "latest_min": 630, "start": "base", "end": "base"}
+  ],
+  "activities": [
+    {"id": "hike", "entry": "ridge", "exit": "ridge", "duration_min": 90, "required": true},
+    {"id": "walk", "entry": "lake", "exit": "lake", "duration_min": 50, "priority": "high"},
+    {"id": "photo", "entry": "lake", "exit": "lake", "duration_min": 20},
+    {"id": "shop", "entry": "lake", "exit": "lake", "duration_min": 30, "priority": "low"}
+  ]
+}
